@@ -1,0 +1,111 @@
+/* Ümumi tənzimləmələr */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1a1a; /* Qara fon */
+    background-image: 
+        radial-gradient(#ff007f 0.5px, transparent 0.5px), 
+        radial-gradient(#ff007f 0.5px, #1a1a1a 0.5px);
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px; /* Kiçik xallı fon effekti */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Qeydiyyat qutusu */
+.register-container {
+    background: #2d2d2d;
+    padding: 40px;
+    border-radius: 20px;
+    border: 4px solid #ff007f; /* Monster High çəhrayısı */
+    box-shadow: 0 0 20px #ff007f, 0 0 40px rgba(0, 0, 0, 0.8);
+    width: 350px;
+    text-align: center;
+    color: white;
+}
+
+/* Başlıq */
+.form-header h1 {
+    font-size: 2.5rem;
+    color: #ff007f;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px #00ffff; /* Neon mavi kölgə */
+}
+
+.form-header p {
+    font-style: italic;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+    color: #cccccc;
+}
+
+/* Giriş sahələri */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #00ffff; /* Neon mavi */
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    background: #1a1a1a;
+    border: 2px solid #ff007f;
+    border-radius: 10px;
+    color: white;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #00ffff;
+    box-shadow: 0 0 10px #00ffff;
+}
+
+/* Düymə */
+.btn-register {
+    width: 100%;
+    padding: 15px;
+    background: #ff007f;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+.btn-register:hover {
+    background: #e60073;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ff007f;
+}
+
+/* Linklər */
+.form-footer {
+    margin-top: 20px;
+    font-size: 0.85rem;
+}
+
+.form-footer a {
+    color: #00ffff;
+    text-decoration: none;
+}
+
+.form-footer a:hover {
+    text-decoration: underline;
+}

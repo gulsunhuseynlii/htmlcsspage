@@ -1,0 +1,180 @@
+/* Ümumi Stil */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+    background-color: #121212;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #000;
+    border-bottom: 3px solid #ff007f;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #ff007f;
+    text-shadow: 2px 2px #00ffff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00ffff;
+}
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('https://i.redd.it/6n0tiqpwavsd1.jpeg'); /* Qaranlıq meşə/qala fonu */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h2 {
+    font-size: 3rem;
+    color: #ff007f;
+    margin-bottom: 10px;
+}
+
+.cta-btn {
+    padding: 15px 30px;
+    background: #00ffff;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    transform: scale(1.1);
+    background: #ff007f;
+    color: white;
+}
+
+/* Personaj Kartları */
+.character-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: #00ffff;
+    margin-bottom: 40px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1e1e1e;
+    border: 2px solid #ff007f;
+    padding: 30px;
+    width: 250px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    box-shadow: 0 0 20px #ff007f;
+    transform: translateY(-10px);
+}
+
+.character-icon {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%; /* Şəkli dairəvi edir */
+    border: 3px solid #ff007f;
+    margin-bottom: 15px;
+    background: #000; /* Şəkil yüklənənə qədər qara fon */
+    transition: 0.5s;
+}
+
+.card:hover .character-icon {
+    transform: rotate(10px) scale(1.1);
+    border-color: #00ffff;
+    box-shadow: 0 0 15px #00ffff;
+}
+.card h4 {
+    color: #ff007f;
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+/* Navbardakı Register Düyməsinin Stili */
+.btn-nav-reg {
+    background-color: #ff007f; /* Monster High Çəhrayısı */
+    color: white !important; /* Yazı ağ olsun */
+    padding: 8px 20px;
+    border-radius: 20px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.btn-nav-reg:hover {
+    background-color: transparent;
+    border-color: #ff007f;
+    color: #ff007f !important;
+    box-shadow: 0 0 10px #ff007f;
+    transform: translateY(-2px);
+}
+
+/* Kiçik ekranlar üçün düzəliş */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-links li {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}
+/* Footer */
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #000;
+    border-top: 2px solid #ff007f;
+    font-size: 0.8rem;
+    color: #666;
+}
